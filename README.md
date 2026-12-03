@@ -1,1 +1,1 @@
-# Placement Management System
+# PMS - Company Edition
