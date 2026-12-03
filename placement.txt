@@ -1,1 +1,2 @@
 Placement rules
+Eligible if CGPA > 1
