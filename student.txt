@@ -1,0 +1,4 @@
+Name: A
+Eligibility: pending
+CGPA: 7
+Branch: CSE
