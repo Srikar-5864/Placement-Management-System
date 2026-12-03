@@ -2,3 +2,4 @@ Name: Srikar
 Eligibility: Eligible
 CGPA: 9.35
 Branch: CSE
+Student module
